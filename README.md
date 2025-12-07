@@ -1,0 +1,1 @@
+# Spatial-watermarking-calculation
